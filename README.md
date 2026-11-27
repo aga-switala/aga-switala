@@ -38,6 +38,11 @@ Here's what I'm getting my hands on:
 
 Just because we can build something doesn't mean we should. But being able to experiment, test and learn faster? Now that's interesting.
 
+### Little milestones 🚀
+
+- Created my GitHub profile and published my first README.
+- Set up my local development environment with VS Code and Git.
+- Cloned my first repository and started building locally.
 ---
 ## Product, Apparently.
 
