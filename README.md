@@ -10,7 +10,7 @@ I believe every product should be built with purpose. Understanding why somethin
 
 I like making complex things simple, asking the awkward but necessary questions, and challenging the occasional *"because we've always done it this way."*
 
-## What I believe in
+## What I believe in 🦄
 
 - Real problems before shiny solutions.
 - Meaningful outcomes over impressive outputs.
