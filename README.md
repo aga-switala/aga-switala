@@ -19,6 +19,7 @@ I like making complex things simple, asking the awkward but necessary questions,
 - Human language over corporate jargon.
 - Simplicity by design, not by accident.
 - Progress over perfection.
+- Experimentation over endless debate.
 
 ---
 ## My little product playground 🧪
